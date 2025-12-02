@@ -121,11 +121,11 @@ const Header = () => {
       {/* Overlay Fullscreen para Móvil */}
       {menuAbierto && (
         <div
-          className="fixed inset-0 bg-black/80 z-40 md:hidden"
+          className="fixed inset-0 bg-black/80 z-[60] md:hidden"
           onClick={cerrarMenu}
         >
           <div
-            className="fixed inset-y-0 left-0 w-4/5 max-w-sm bg-white shadow-2xl z-50 overflow-y-auto"
+            className="fixed inset-y-0 left-0 w-4/5 max-w-sm bg-white shadow-2xl z-[70] overflow-y-auto"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Header del menú móvil */}
